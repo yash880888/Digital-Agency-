@@ -1,0 +1,275 @@
+*
+{
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+    background-color: #19191B;
+}
+
+.main{
+    width: 1170px;
+    margin: auto;
+    color: white;
+}
+
+.header{
+    display: inline-block;
+    padding: 20px 10px;
+    width: 1170px;
+}
+
+.menu{
+    display: inline-block;
+    margin-left: 300px;
+}
+
+.menu ul{
+    text-decoration: none;
+    list-style: none;
+    display: inline-block;
+}
+
+.menu ul li{
+    float: left;
+    padding: 5px 10px;
+   
+}
+
+.menu ul li a{
+     color:  #FFFFFFB2;
+     list-style: none;
+     text-decoration: none;
+}
+
+.menu ul li a:hover
+{
+    opacity: 0.7;
+    color: blueviolet;
+}
+
+.menu button{
+    margin-left: 200px;
+    float: right;
+    color:  #FFFFFFB2;
+    background-color: #19191B;
+    padding: 7px 15px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.content-container{
+    height: 400px;
+}
+
+.content-container .leftbar{
+    width: 50%;
+    float: left;
+    padding:70px 0;
+}
+
+.content-container .leftbar button{
+    background-color:   #5454D4;
+    color: white;
+    padding: 12px 26px;
+    margin-left: 20px;
+}
+
+.content-container .leftbar  h1{
+    padding: 20px 20px;
+}
+
+
+.content-container .leftbar p{
+    padding: 10px 20px;
+}
+
+.rightbar{
+    float: left;
+    width: 50%;
+}
+
+.box-container{
+    position: relative;
+    width: fit-content;
+    margin: auto;
+    margin-top: 70px;
+}
+
+
+.box {
+  position: absolute;
+  width: 350px;
+  top: 0;
+  left: 0;
+}
+
+
+
+.black-box{
+     z-index: 2;
+  top: 30px;
+  left: 15px;
+  overflow: hidden;
+}
+
+
+.blue-box{
+  z-index: 1;   
+  overflow: hidden;
+  /* background-color: blue; */
+}
+
+.person-img {
+  position: relative;
+  z-index: 3;
+  width: 300px;
+  left: 50px;
+  overflow: hidden;
+  height: 400px;
+  top: -51px;
+}
+
+.video-container h1{
+    display: inline-block;
+    font-size: 35px;
+}
+
+.video-container p{
+    padding: 15px 0;
+    font-size: 15px;
+    float: right;
+    display: inline-block;   
+}
+
+.service-container{
+    text-align: center;
+}
+
+.service-box{
+    min-height: 350px;
+}
+
+.service-container h1{
+    padding: 70px;
+}
+
+.service-container i{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.service-container .box1{
+    width: 20%;
+    float: left;
+    padding: 30px 80px;
+}
+
+
+.service-container .box2{
+    width: 20%;
+    float: left;
+    padding: 30px 80px;
+}
+
+.service-container .box3{
+      width: 20%;
+    float: left;
+    padding: 30px 74px;
+}
+
+
+
+.service-container .box4{
+     width: 20%;
+    float: left;
+    padding: 30px 80px;
+}
+
+
+.service-container .box5{
+     width: 20%;
+    float: left;
+    padding: 30px 80px;
+}
+
+.service-container .box6    {
+     width: 20%;
+    float: left;
+    padding: 30px 74px;
+}
+
+.portfolio {
+    text-align: center;
+}
+
+.portfolio-box{
+    min-height: 480px;
+}
+.portfolio h1{
+    padding: 70px;
+}
+
+.portfolio .box7{
+    float: left;
+    width: 33.33%;
+}
+
+.portfolio .box8{
+    float: left;
+    width: 33.33%;
+}
+
+.portfolio .box9{
+    float: left;
+    width: 33.33%;
+}
+
+.portfolio .box7 img{
+    padding: 20px 0;
+
+}
+
+
+.portfolio .box8 img{
+    padding: 100px 0;
+}
+
+
+.portfolio .box9 img{
+    padding: 180px 0;
+}
+
+.footer{
+    min-height: 300px;
+}
+
+.footer h1{
+    font-size: 50px;
+    display: inline-block;
+}
+
+.footer button{
+    display: inline-block;
+    float: right;
+    padding: 15px 30px;
+    background-color: #5454D4;
+    color: white;
+    margin-top: 30px;
+}
+
+.inner-footer {
+
+    display: inline-block;
+}
+
+.inner-footer p{
+    color: gray;
+    display: inline-block;
+    padding: 65px ;
+    margin-top: -20px;
+    transform: translateY(-12px);
+    
+}
